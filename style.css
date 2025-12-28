@@ -1,0 +1,395 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+/* VARIABLES */
+:root {
+    --bg: linear-gradient(135deg, #667eea, #764ba2);
+    --text: #222;
+    --card: #ffffff;
+    --accent: #ff5722;
+}
+/* BODY */
+body {
+    font-family: Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    transition: 0.4s;
+}
+/* HEADER */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: var(--card);
+    padding: 1rem;
+}
+
+.logo {
+    color: var(--accent);
+}
+
+/* NAVBAR */
+.navbar ul {
+    display: flex;
+    list-style: none;
+    gap: 2.5rem;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: var(--text);
+    font-weight: bold;
+}
+
+/* HAMBURGER */
+#menu-toggle {
+    display: none;
+}
+
+.hamburger {
+    display: none;
+    flex-direction: column;
+    cursor: pointer;
+}
+
+.hamburger span {
+    width: 25px;
+    height: 3px;
+    background: var(--text);
+    margin: 4px 0;
+}
+.navbar a{
+  position: relative;
+}
+
+.navbar a::after{
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -5px;
+  width: 0%;
+  height: 2px;
+  background: rgb(203, 203, 203);
+  transition: width 0.3s ease;
+}
+
+.navbar a:hover::after{
+  width: 100%;
+}
+
+/* SECTIONS */
+.section {
+    width: 90%;
+    max-width: 1000px;
+    margin: 2rem auto;
+    padding: 2rem;
+    background: var(--card);
+    border-radius: 12px;
+}
+
+/* ABOUT BACKGROUND IMAGE */
+body{
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+     url("image 4.png ") center/cover;
+    color: white;
+}
+.about-bg {
+    background: linear-gradient(rgba(164, 162, 162, 0.5), rgba(53, 71, 79, 0.5)),
+    url("image 4.png ") center/cover;
+    color: white;
+    }
+
+/* ABOUT */
+.about-box {
+    display: flex;
+    gap: 2rem;
+    align-items: center;
+}
+
+.about-box img {
+    width: 180px;
+    border-radius: 50%;
+    border: 4px solid #ffeb3b;
+}
+
+/* PROJECTS */
+
+#projects{
+   background: linear-gradient(135deg, #5ebb6a, #474d46);
+}
+
+.projects {
+  
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+}
+
+.card {
+    border-radius: 12px;
+    overflow: hidden;
+    color: rgb(242, 247, 244);
+    transition: transform 0.3s;
+}
+
+.card img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+}
+
+.card h3,
+.card p {
+    padding: 1rem;
+}
+
+/* DIFFERENT COLORS */
+.card1 { background: linear-gradient(135deg, #ff512f, #dd2476); }
+.card2 { background: linear-gradient(135deg, #36d1dc, #5b86e5); }
+.card3 { background: linear-gradient(135deg, #11998e, #38ef7d); }
+
+/* CONTACT BACKGROUND */
+.contact-bg {
+    background: linear-gradient(135deg, #ccc0ae, #c393bb);
+}
+
+/*HEADER*/
+.header{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1em 2em;
+  background: #222;
+  color: #fff;
+}
+
+.logo{
+  font-size: 2rem;
+}
+
+.navbar ul{
+  display: flex;
+  list-style: none;
+  gap: 2em;
+}
+
+.navbar a{
+  text-decoration: none;
+  color: white;
+  font-size: 1rem;
+}
+/* SECTIONS*/
+.section{
+  padding: 4em 2em;
+  text-align: center;
+}
+
+h2{
+  font-size: 2.2rem;
+  margin-bottom: 1em;
+}
+
+/* ABOUT*/
+.about-box{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 2em;
+}
+
+.about-box img{
+  width: 200px;
+  border-radius: 50%;
+}
+
+.about-box p{
+  font-size: 1rem;
+  max-width: 600px;
+}
+
+/* PROJECTS */
+.projects{
+  display: flex;
+  justify-content: center;
+  gap: 2em;
+  flex-wrap: wrap;
+}
+
+.card{
+  width: 250px;
+  padding: 1.5em;
+  box-shadow: 0 0 10px rgba(178, 42, 139, 0.2);
+}
+
+.card h3{
+  font-size: 1.2rem;
+  margin: 0.8em 0;
+}
+
+.card p{
+  font-size: 0.95rem;
+}
+
+/* CONTACT */
+.contact-form{
+  max-width: 400px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 1em;
+}
+
+.contact-form input,
+.contact-form textarea{
+  padding: 0.7em;
+  font-size: 1em;
+}
+
+.contact-form button{
+  padding: 0.7em;
+  font-size: 1em;
+  background: #222;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+/* FOOTER */
+
+footer{
+  padding: 1.5em;
+  background: #68a18b;
+  color: rgb(244, 244, 244);
+  font-size: 0.9rem;
+}
+
+/*  MOBILE – up to 768px  */
+@media (max-width: 768px){
+
+  html{
+    font-size: 14px; /* 1rem = 14px */
+  }
+
+  .navbar{
+    display: none;
+  }
+
+  .hamburger{
+    display: flex;
+  }
+
+  #menu-toggle:checked ~ .navbar{
+    display: block;
+    position: absolute;
+    top: 60px;
+    right: 20px;
+    background: #643c91;
+  }
+
+  .navbar ul{
+    flex-direction: column;
+    padding: 1em;
+  }
+
+  .about-box{
+    flex-direction: column;
+  }
+}
+
+/*  TABLET – 769px to 1024px */
+@media (min-width: 769px) and (max-width: 1024px){
+
+  html{
+    font-size: 15px; /* 1rem = 15px */
+  }
+
+  .about-box{
+    flex-direction: column;
+  }
+
+  .projects{
+    gap: 1.5em;
+  }
+}
+
+/*  DESKTOP – above 1024px */
+@media (min-width: 1025px){
+
+  html{
+    font-size: 16px;
+  }
+}
+/* DARK MODE */
+
+/* Button style */
+.dark-btn{
+  position: fixed;
+  top: 20px;
+  right: 500px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  background: #222;
+  color: #fff;
+  padding: 0.5em 1em;
+  border-radius: 20px;
+}
+
+/* Hide checkbox */
+#dark-toggle{
+  display: none;
+}
+
+/* When dark mode is ON */
+#dark-toggle:checked ~ .header,
+#dark-toggle:checked ~ section,
+#dark-toggle:checked ~ section footer{
+  background: #040404;
+  color: #eee;
+}
+
+/* Text colors */
+#dark-toggle:checked ~ section h2,
+#dark-toggle:checked ~ section p,
+#dark-toggle:checked ~ .header a{
+  color: #eee;
+}
+
+/* Cards */
+#dark-toggle:checked ~ section .card{
+  background: #1e1e1e;
+  color: #fff;
+}
+
+/* Contact form */
+#dark-toggle:checked ~ section input,
+#dark-toggle:checked ~ section textarea{
+  background: #222;
+  color: white;
+  border: 1px solid #555;
+}
+
+/* Button */
+#dark-toggle:checked ~ section button{
+  background: #444;
+}
+.header{
+  animation: navSlide 1s ease forwards;
+}
+
+@keyframes navSlide{
+  from{
+    transform: translateY(-100%);
+    opacity: 0;
+  }
+  to{
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
